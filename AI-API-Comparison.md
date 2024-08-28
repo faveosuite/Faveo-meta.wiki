@@ -1,5 +1,3 @@
-## **AI API Comparison**
-
 ### **1. OpenAI API**
 
 **Features:**
