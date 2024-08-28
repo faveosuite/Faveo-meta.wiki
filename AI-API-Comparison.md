@@ -206,33 +206,7 @@ advanced information retrieval.
 
 ---
 
-### **8. ClarifyAI**
-
-**Features:**
-- **AI-Powered Analytics:** Analyzes and extracts insights from large datasets.
-- **Text Analysis:** Processes and understands text data.
-- **Data Visualization:** Includes features for visualizing data insights.
-
-**Documentation:** [ClarifyAI Documentation](https://clarify.ai/docs)
-
-**Pricing:** Detailed pricing on the [ClarifyAI Pricing](https://clarify.ai/pricing) page.
-
-**Pros:**
-- **Advanced Analytics:** Strong capabilities in data analysis and insights extraction.
-- **Visualization Tools:** Effective for visualizing and interpreting data.
-- **Integration:** Designed for easy data processing workflow integration.
-
-**Cons:**
-- **Specialized Focus:** Primarily focused on analytics, which may not fit all NLP or text generation needs.
-- **Complex Pricing:** Pricing can be complex depending on service level and features.
-
-**Why Choose This Model:**
-- **Data Insights:** Ideal for applications requiring advanced data analysis and visualization.
-- **Integration-Friendly:** Designed to integrate seamlessly into existing data workflows, making it suitable for enterprise applications.
-
----
-
-### **9. ADA (AI Data Analysis)**
+### **8. ADA (AI Data Analysis)**
 
 **Features:**
 - **Data Analysis:** Provides tools for analyzing complex datasets and extracting actionable insights.
