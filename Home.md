@@ -26,25 +26,45 @@
 
 ---
 
-### **2. Google Gemini API**
+### **2. Google AI Models**
 
 **Features:**
-- **Advanced Generative AI:** Provides high-quality natural language understanding and text generation.
-- **Text Generation:** Produces high-quality, context-aware text.
-- **Natural Language Understanding:** Extracts meaningful insights from text.
 
-**Documentation:** [Google Gemini API Documentation](https://cloud.google.com/gemini/docs)
+**a. Google BERT (Bidirectional Encoder Representations from Transformers):**
+- **Contextual Understanding:** Excels at understanding the context of words in a sentence.
+- **Text Classification:** Used for various text classification tasks, including sentiment analysis and entity recognition.
+- **Question Answering:** Effective in question answering systems due to its deep understanding of language.
 
-**Pricing:** Details available on the [Google Gemini Pricing](https://cloud.google.com/gemini/pricing) page. Pricing varies by usage and features.
+**Documentation:** [Google BERT Documentation](https://github.com/google-research/bert)
+
+**b. Google T5 (Text-To-Text Transfer Transformer):**
+- **Unified Approach:** Treats every NLP problem as a text-to-text problem, providing a unified model for various tasks.
+- **Text Generation and Translation:** Strong capabilities in generating text and translating languages.
+
+**Documentation:** [Google T5 Documentation](https://github.com/google-research/text-to-text-transfer-transformer)
+
+**c. Google LaMDA (Language Model for Dialogue Applications):**
+- **Conversational AI:** Designed specifically for engaging in natural, open-ended conversations.
+- **Contextual Responses:** Generates responses based on the flow and context of the conversation.
+
+**Documentation:** [Google LaMDA Documentation](https://cloud.google.com/blog/products/ai-machine-learning/introducing-lamda-a-new-way-for-google-to-understand-conversation)
+
+**d. Google PaLM (Pathways Language Model):**
+- **Multitask Learning:** Capable of handling a wide range of tasks with a single model.
+- **Advanced Performance:** Offers state-of-the-art performance on various benchmarks and tasks.
+
+**Documentation:** [Google PaLM Documentation](https://ai.googleblog.com/2022/04/introducing-pathways-language-model.html)
+
+**Pricing:** Google AI models' pricing varies by model and usage. For detailed information, visit the [Google Cloud Pricing](https://cloud.google.com/pricing) page.
 
 **Pros:**
-- **High Performance:** Strong capabilities in text generation and understanding.
-- **Integration with Google Cloud:** Benefits from Google’s cloud infrastructure for scalability and reliability.
-- **Advanced Features:** Supports a range of sophisticated NLP tasks.
+- **Advanced Capabilities:** State-of-the-art models for various NLP tasks and conversational AI.
+- **Integration with Google Cloud:** Leverages Google's cloud infrastructure for reliability and scalability.
+- **Cutting-Edge Performance:** Includes some of the latest advancements in AI research.
 
 **Cons:**
-- **Pricing Complexity:** Pricing may be complex and variable.
-- **Less Community Support:** Smaller community and less extensive documentation compared to OpenAI.
+- **Pricing Complexity:** Pricing can be complex and varies based on specific models and usage.
+- **Less Community Support:** May have less community support compared to more widely adopted APIs.
 
 ---
 
